@@ -1,4 +1,4 @@
-Welcome to the TrabalhoAndroid wiki!
+Welcome to the EventHere wiki!
 
 O link para acessar o web server é http://eventhere.esy.es
 
